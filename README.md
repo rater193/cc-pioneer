@@ -7,10 +7,10 @@ For a CC:Tweaked Crafty Mining Turtle with a diamond pickaxe. Reserve the mining
 Run this in the founder shell with HTTP enabled.
 
 ```
-wget run https://raw.githubusercontent.com/rater193/cc-pioneer/main/install.lua
+wget run https://raw.githubusercontent.com/rater193/cc-pioneer/main/offline.lua
 ```
 
-The installer checks the downloaded version, length and Lua syntax. It preserves existing startup scripts and saves recognized older versions as /pioneer-before-04.bak. Run pioneer manually if you already have a custom startup.
+This single download includes the entire program. The installer checks Lua syntax before installation. It preserves existing startup scripts and saves recognized older versions as /pioneer-before-04.bak. Run pioneer manually if you already have a custom startup.
 
 ## Offline installation
 
